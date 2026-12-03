@@ -1,3 +1,7 @@
+[![make.fun · btc-race-24h-20261202-1800](https://make.fun/badge/btc-race-24h-20261202-1800.svg)](https://make.fun/bounty/btc-race-24h-20261202-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261202-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261202-1800/Destro82d/btc-race-24h-20261202-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261202-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261202-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261202-1800/Destro82d/btc-race-24h-20261202-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261202-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261202-1800)
+
 # Long Lattice 24h — BTC scalp bot
 
 A causal trading bot for make.fun's `btc-race-24h-20261202-1800` competition
